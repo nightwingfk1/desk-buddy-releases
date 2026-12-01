@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/nightwingfk1/desk-buddy-releases/releases/latest/download/DeskBuddy.exe"><b>⬇ Download DeskBuddy.exe</b></a>
-  &nbsp;·&nbsp; Windows 10 / 11 &nbsp;·&nbsp; free &nbsp;·&nbsp; about 61 MB &nbsp;·&nbsp; no installer
+  &nbsp;·&nbsp; Windows 10 / 11 &nbsp;·&nbsp; free &nbsp;·&nbsp; about 68 MB &nbsp;·&nbsp; no installer
 </p>
 
 ---
@@ -31,7 +31,9 @@
   Very, very rarely, a UFO comes for it.
 - **Mini-games and a shop.** Three 30-60 second games (a runner, a stacker and a reflex game) in a small strip above
   the taskbar. Coins buy hats, coats, furniture it lives with (a bed, a fish tank, a box to hide in...) and gear
-  (a greatsword, a katana, an umbrella).
+  (a greatsword, a katana, an umbrella, and **DRAGON SOUL**, which turns it into a little fire-breathing dragon in
+  one of five colours).
+- **A head start on the dragon.** Open the shop and type **DRAGON**: 500 coins, once.
 - **Keeps you company while you work.** A focus timer (15, 25 or 50 minutes) where it sits quietly by an hourglass,
   then holds up a BREAK! sign. It dances when music plays and pants when your PC is working hard.
 - **Follows the calendar.** Halloween, Diwali, Holi, Christmas and New Year, Ramzan, Eid and Bakri Eid, its adoption
@@ -62,6 +64,7 @@ Handy to know:
 | **Right-click** | the menu |
 | **Ctrl + Alt + G** | hide it / bring it back |
 | **Esc** in a game | boss key: the game vanishes instantly |
+| Type **DRAGON** in the shop | 500 coins, once: a head start on DRAGON SOUL |
 
 Settings → **Start at login** makes it turn up every time you start your PC.
 

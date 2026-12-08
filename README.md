@@ -1,16 +1,17 @@
 <p align="center">
-  <img src="assets/demo.gif" alt="Desk Buddy: a tiny pixel cat on the Windows taskbar sniffs an icon, gets a pat, knocks a mug off an icon, then gets the zoomies" width="792">
+  <img src="assets/demo.gif" alt="Mewbar: a tiny pixel cat on the Windows taskbar sniffs an icon, gets a pat, knocks a mug off an icon, then gets the zoomies" width="792">
 </p>
 
-<h1 align="center">Desk Buddy</h1>
+<h1 align="center">Mewbar</h1>
 
 <p align="center">
   <b>A tiny pixel cat that lives on your Windows taskbar.</b><br>
-  It wanders between your icons, naps, chases mice, knocks things off, and plays little games with you.
+  It wanders between your icons, naps, chases mice, knocks things off, and plays little games with you.<br>
+  <sub>Formerly <b>Desk Buddy</b>: <a href="#desk-buddy-is-now-mewbar">same cat, new name</a>.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nightwingfk1/desk-buddy-releases/releases/latest/download/DeskBuddy.exe"><b>⬇ Download DeskBuddy.exe</b></a>
+  <a href="https://github.com/nightwingfk1/mewbar-releases/releases/latest"><b>⬇ Download Mewbar</b></a>
   &nbsp;·&nbsp; Windows 10 / 11 &nbsp;·&nbsp; free &nbsp;·&nbsp; about 68 MB &nbsp;·&nbsp; no installer
 </p>
 
@@ -46,7 +47,7 @@
 
 ## Getting started
 
-1. [Download **DeskBuddy.exe**](https://github.com/nightwingfk1/desk-buddy-releases/releases/latest/download/DeskBuddy.exe)
+1. [Download **Mewbar.exe**](https://github.com/nightwingfk1/mewbar-releases/releases/latest) from the latest release
    and put it wherever you like (your Desktop or Documents is fine).
 2. Double-click it. There's nothing to install.
 3. **Windows may warn you** ("Windows protected your PC") because the app isn't signed yet. Click
@@ -72,30 +73,42 @@ Settings → **Start at login** makes it turn up every time you start your PC.
 
 Everything stays on your PC: **no accounts, no ads, no telemetry**.
 
-- It never goes online unless you ask it to check for updates (off by default).
+- It only goes online to check for updates: once a day (you can turn that off in Settings → MORE), or when you
+  click CHECK NOW. It sends nothing about you, just the request.
 - To dance it reads only **how loud** your speakers are, never what's playing.
 - It notices **that** a key was pressed (to react to typing), never which key.
 - It looks at the taskbar's pixels to find your icons; those pictures stay in memory and are never saved.
-- Your progress is one file on your PC: `%APPDATA%\DeskBuddy\save.json`.
+- Your progress is one file on your PC: `%APPDATA%\Mewbar\save.json`.
 
 ## Updating
 
 **Settings → Check for updates…** downloads the newest version from this page, checks it against its published
 SHA-256 checksum and restarts. Your cat, coins and everything else stay. You can also turn on
-**Check for updates daily**. Or update by hand: quit Desk Buddy from its menu, replace `DeskBuddy.exe` with the new one,
-start it.
+**Check for updates daily**. Or update by hand: quit Mewbar from its menu, replace your `Mewbar.exe` (or
+`DeskBuddy.exe`) with the new one, start it.
+
+## Desk Buddy is now Mewbar
+
+Same cat, new name (from version 1.8.0). If you already have Desk Buddy there's nothing to do: it updates itself as
+usual, and your cat, its name, coins and everything else come along.
+
+- Your save is **copied** to `%APPDATA%\Mewbar` the first time Mewbar starts. The old `%APPDATA%\DeskBuddy` folder
+  stays as a backup (with a note in it); delete it whenever you like.
+- **Start at login** switches over by itself, so it never starts twice.
+- An updated copy keeps its file name, `DeskBuddy.exe`, so your shortcuts and pinned icon keep working. New downloads
+  are called `Mewbar.exe`.
 
 ## Uninstall
 
-Turn off **Start at login**, choose **Quit** from the menu, delete `DeskBuddy.exe`, and delete the
-`%APPDATA%\DeskBuddy` folder.
+Turn off **Start at login**, choose **Quit** from the menu, delete `Mewbar.exe` (or `DeskBuddy.exe`), and delete the
+`%APPDATA%\Mewbar` folder (and `%APPDATA%\DeskBuddy`, if it's still there).
 
 ## Feedback
 
-Found a bug or have an idea? Open an [issue](https://github.com/nightwingfk1/desk-buddy-releases/issues) or say hi in
-[Discussions](https://github.com/nightwingfk1/desk-buddy-releases/discussions).
+Found a bug or have an idea? Open an [issue](https://github.com/nightwingfk1/mewbar-releases/issues) or say hi in
+[Discussions](https://github.com/nightwingfk1/mewbar-releases/discussions).
 
 ---
 
-<sub>Every release's `DeskBuddy.exe.sha256` holds the file's SHA-256 checksum. The Salah reminders' city list is
+<sub>Every release's `Mewbar.exe.sha256` holds the file's SHA-256 checksum. The Salah reminders' city list is
 from <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0). macOS isn't supported yet.</sub>

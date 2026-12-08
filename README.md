@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nightwingfk1/mewbar-releases/releases/latest"><b>⬇ Download Mewbar</b></a>
+  <a href="https://github.com/nightwingfk1/mewbar-releases/releases/latest/download/Mewbar.exe"><b>⬇ Download Mewbar.exe</b></a>
   &nbsp;·&nbsp; Windows 10 / 11 &nbsp;·&nbsp; free &nbsp;·&nbsp; about 68 MB &nbsp;·&nbsp; no installer
 </p>
 
@@ -47,7 +47,7 @@
 
 ## Getting started
 
-1. [Download **Mewbar.exe**](https://github.com/nightwingfk1/mewbar-releases/releases/latest) from the latest release
+1. [Download **Mewbar.exe**](https://github.com/nightwingfk1/mewbar-releases/releases/latest/download/Mewbar.exe)
    and put it wherever you like (your Desktop or Documents is fine).
 2. Double-click it. There's nothing to install.
 3. **Windows may warn you** ("Windows protected your PC") because the app isn't signed yet. Click
